@@ -1,282 +1,102 @@
-# Support Structures and Viability Regions
+# Flows, Support Structures, and Viability
 
-## A Framework for Implementation, Maintenance, and the Hidden Cost of Persistent Organization
+## A Framework for Persistence Under Entropic Pressure
 
 ---
 
 # Abstract
 
-Persistent organization does not emerge from descriptions alone.
+Persistent organization does not maintain itself.
 
-Every persistent process requires supporting structures that continuously supply the conditions necessary for its continued existence.
+Every organized system exists within a universe governed by conservation laws and thermodynamic constraints.
 
-Support structures may become hidden behind abstractions, interfaces, and institutions, but they do not disappear.
+No organization receives unlimited sustaining resources for free.
+
+Every persistent process depends upon ongoing flows that counter degradation.
+
+These flows may consist of:
+
+* energy
+* matter
+* information
+* repair
+* coordination
+* reproduction
 
 The central claim of this framework is:
 
-> Persistent organization exists only within viability regions generated and maintained by supporting processes.
+> Persistent organization exists only while sustaining flows remain accessible.
 
-Affordances are not free.
+Support structures are mechanisms that generate, regulate, store, reproduce, and redirect sustaining flows.
 
-Capabilities are not free.
+Because support structures themselves depend upon additional sustaining flows, all persistence is recursively dependent.
 
-Freedom of action is not free.
+Stable interfaces often conceal these dependencies.
 
-All require implementation.
-
-The maintenance burden may be hidden, distributed, or compressed, but it remains real.
+Collapse occurs when sustaining flows become insufficient to maintain organizational integrity.
 
 ---
 
-# Part I: Description and Implementation
+# Part I: Flow Primacy
 
-## 1. Description Space
+## 1. Conservation Principle
 
-Descriptions specify possible organization.
+No persistent organization can obtain unlimited sustaining resources from nothing.
 
-Examples include:
+There is no free maintenance.
 
-* blueprints
-* laws
-* software source code
-* scientific theories
-* contracts
-* plans
+There is no free repair.
 
-Descriptions specify organizational possibilities.
+There is no free persistence.
 
-Descriptions do not execute themselves.
+Every persistent process consumes resources.
 
 ---
 
-## 2. Implementation Space
+## 2. Entropic Pressure Principle
 
-Implementation consists of physical processes that realize organizational possibilities.
-
-Examples include:
-
-* factories
-* computers
-* institutions
-* cells
-* organisms
-* infrastructure
-
-Implementation executes.
-
-Descriptions merely specify.
-
----
-
-## 3. Implementation Principle
-
-No description produces effects without implementation.
-
-Thus:
-
-```text
-description
-≠
-execution
-```
-
-A blueprint is not a factory.
-
-A constitution is not a state.
-
-A software repository is not a running system.
-
----
-
-## 4. Hidden Implementation
-
-Stable interfaces often hide implementation.
+In the absence of sustaining flows, organized systems tend toward degradation.
 
 Examples:
 
 ```text
-cloud service
+organism
 ↓
-datacenters
+starvation
+↓
+death
 ```
 
 ```text
-money
+building
 ↓
-financial infrastructure
+weathering
+↓
+decay
 ```
 
 ```text
 institution
 ↓
-administrative processes
-```
-
-Implementation may become invisible.
-
-Implementation does not disappear.
-
----
-
-# Part II: Support Structures
-
-## 5. Support
-
-Support consists of processes that maintain the viability of another process.
-
-Examples include:
-
-* metabolism
-* electricity
-* maintenance
-* governance
-* education
-* transportation
-* memory
-
-Support creates conditions for persistence.
-
----
-
-## 6. Support Structures
-
-Support structures are persistent organizations whose primary role is generating viability for dependent processes.
-
-Examples include:
-
-* ecosystems
-* electrical grids
-* legal systems
-* language
-* scientific knowledge
-* supply chains
-
-Support structures make higher-order organization possible.
-
----
-
-## 7. Support Cost
-
-Support is never free.
-
-Support consumes:
-
-* energy
-* matter
-* time
-* attention
-* coordination
-* maintenance effort
-
-Every persistent capability carries support requirements.
-
----
-
-## 8. Support Compression
-
-Support compression occurs when one support structure sustains many dependent processes.
-
-Examples:
-
-```text
-language
+loss of knowledge
 ↓
-millions of conversations
+dysfunction
 ```
 
-```text
-road network
-↓
-millions of trips
-```
-
-```text
-operating system
-↓
-millions of applications
-```
-
-Compression reduces support cost per dependent process.
-
-Compression does not eliminate support cost.
+Persistence requires continuous opposition to degradation.
 
 ---
 
-# Part III: Viability Regions
+## 3. Flow Primacy Principle
 
-## 9. Viability Region
-
-A viability region is a region of state-space from which sustaining support remains accessible.
-
-Persistence is possible only while support remains reachable.
-
----
-
-## 10. Sustaining Flows
-
-Persistent organization requires ongoing flows.
-
-Examples:
-
-```text
-cell
-↓
-energy
-nutrients
-repair
-```
-
-```text
-company
-↓
-revenue
-employees
-knowledge
-infrastructure
-```
-
-```text
-civilization
-↓
-food
-energy
-institutions
-maintenance
-```
-
-Persistence depends upon continuing access to sustaining flows.
-
----
-
-## 11. Flow Loss
-
-Loss of sustaining flows reduces viability.
-
-Examples:
-
-* starvation
-* bankruptcy
-* infrastructure failure
-* institutional collapse
-
-The process may remain intact temporarily.
-
-The viability region contracts.
-
----
-
-## 12. Viability Generation
-
-Viability is not a property of isolated objects.
-
-Viability is generated by supporting structures.
+Persistent organization is maintained by flows rather than objects.
 
 Thus:
 
 ```text
-support
+flows
 ↓
-viability
+organization
 ↓
 persistence
 ```
@@ -289,168 +109,470 @@ object
 persistence
 ```
 
+Objects persist only while sustaining flows remain sufficient.
+
 ---
 
-# Part IV: Recursive Support
+## 4. Types of Sustaining Flows
 
-## 13. Support-of-Support Principle
+Examples include:
 
-Every support structure depends upon additional support structures.
+* energy flows
+* material flows
+* information flows
+* maintenance flows
+* coordination flows
+* reproductive flows
+
+Most persistent systems depend upon multiple flow classes simultaneously.
+
+---
+
+# Part II: Support Structures
+
+## 5. Support Structures
+
+Support structures are organizations that generate, regulate, store, reproduce, or distribute sustaining flows.
+
+Examples include:
+
+* ecosystems
+* electrical grids
+* transportation networks
+* educational systems
+* legal systems
+* scientific institutions
+* communication networks
+
+Support structures maintain access to flows.
+
+---
+
+## 6. Hidden Support
+
+Stable interfaces conceal support structures.
 
 Examples:
 
 ```text
-road
+light switch
 ↓
-maintenance crews
+electrical grid
 ```
 
 ```text
-maintenance crews
+money
 ↓
-food system
+financial infrastructure
 ```
 
 ```text
-food system
+internet connection
 ↓
-energy system
+communications infrastructure
 ```
 
-Support is recursive.
+Users observe interfaces.
+
+Support generation remains largely invisible.
 
 ---
 
-## 14. Recursive Viability
+## 7. Support Cost
 
-A process remains viable only while the support structures generating its viability remain viable.
+Every support structure consumes sustaining flows.
+
+Examples include:
+
+* energy
+* labor
+* maintenance
+* coordination
+* repair
+* replacement
+
+Support structures do not eliminate cost.
+
+They redistribute and manage cost.
+
+---
+
+## 8. Support Compression
+
+Support compression occurs when a single support structure sustains many dependent processes.
+
+Examples:
+
+```text
+language
+↓
+millions of conversations
+```
+
+```text
+operating system
+↓
+millions of applications
+```
+
+```text
+electrical grid
+↓
+millions of devices
+```
+
+Compression reduces cost per dependent process.
+
+Compression does not eliminate total support requirements.
+
+---
+
+# Part III: Hidden Dependency
+
+## 9. Dependency Principle
+
+Every sustaining flow depends upon additional sustaining flows.
+
+Examples:
+
+```text
+food
+↓
+agriculture
+```
+
+```text
+agriculture
+↓
+energy
+```
+
+```text
+energy
+↓
+infrastructure
+```
+
+```text
+infrastructure
+↓
+knowledge
+```
+
+Dependencies are recursive.
+
+---
+
+## 10. Hidden Dependency Principle
+
+The dependency graph supporting persistence is only partially observable.
+
+Most systems depend upon support structures that remain largely invisible during normal operation.
+
+Therefore:
+
+> Every persistent system depends upon unknown dependencies.
+
+---
+
+## 11. Interface Illusion
+
+Stable interfaces encourage the belief that supporting flows are automatic.
+
+Examples:
+
+```text
+water faucet
+↓
+water appears
+```
+
+```text
+electric outlet
+↓
+electricity appears
+```
+
+```text
+grocery store
+↓
+food appears
+```
+
+The interface remains visible.
+
+Flow generation remains hidden.
+
+---
+
+## 12. Dependency Discovery
+
+Failure often reveals hidden dependencies.
+
+Examples include:
+
+* shortages
+* outages
+* supply chain failures
+* institutional collapse
+
+Failure exposes support structures previously taken for granted.
+
+---
+
+# Part IV: Viability
+
+## 13. Viability Region
+
+A viability region is a region of state-space from which required sustaining flows remain accessible.
+
+Persistence remains possible only within the viability region.
+
+---
+
+## 14. Generated Viability
+
+Viability is generated rather than possessed.
 
 Thus:
 
 ```text
-process viability
+support structures
 ↓
-support viability
+sustaining flows
 ↓
-support-of-support viability
+viability
+↓
+persistence
 ```
+
+Viability is not an intrinsic property of isolated objects.
 
 ---
 
-## 15. Dependency Visibility
+## 15. Flow Loss
 
-Support structures often become invisible during stable operation.
+Loss of sustaining flows contracts viability.
 
-People typically notice:
+Examples:
 
-* outages
-* failures
-* shortages
-* collapse
+```text
+energy shortage
+↓
+reduced industrial capacity
+```
 
-rather than:
+```text
+loss of knowledge
+↓
+reduced repair capability
+```
 
-* maintenance
-* operation
-* continuity
+```text
+institutional failure
+↓
+reduced coordination
+```
 
-Success hides support.
+Flow loss reduces accessible future states.
 
-Failure reveals support.
+---
+
+## 16. Collapse Principle
+
+Collapse occurs when sustaining flows fall below the level required to maintain organizational integrity.
+
+Typically:
+
+```text
+flow loss
+↓
+support degradation
+↓
+additional flow loss
+↓
+organizational breakdown
+```
+
+Collapse often occurs through cascading failure.
 
 ---
 
 # Part V: Affordance Capacity
 
-## 16. Affordance Capacity
+## 17. Affordance Capacity
 
-Affordance capacity measures access to viable future trajectories.
+Affordance capacity measures access to viable future interventions.
 
 Affordances represent actionable possibilities.
 
 ---
 
-## 17. Generated Affordances
+## 18. Generated Affordances
 
-Affordances are generated by support structures.
+Support structures generate affordances.
 
 Examples:
 
 ```text
-road network
+astronomy
 ↓
-travel options
+asteroid detection
+↓
+planetary defense affordance
 ```
 
 ```text
-education
+medical research
 ↓
-career options
+vaccine development
+↓
+disease response affordance
 ```
 
 ```text
-language
+transportation infrastructure
 ↓
-coordination options
+resource movement
+↓
+famine mitigation affordance
 ```
 
-Support generates affordances.
+Support structures create options.
 
 ---
 
-## 18. Affordance Consumption
+## 19. Affordance Loss
 
-Some actions consume affordance capacity.
+Affordance capacity decreases when supporting flows disappear.
 
-Examples:
+Examples include:
 
-* resource depletion
-* institutional corruption
 * infrastructure neglect
+* knowledge loss
+* institutional corruption
+* resource depletion
+
+Lost support reduces future intervention capability.
 
 ---
 
-## 19. Affordance Investment
+## 20. Affordance Investment
 
-Some actions increase affordance capacity.
+Some activities increase affordance capacity.
 
-Examples:
+Examples include:
 
 * education
 * maintenance
-* scientific discovery
+* scientific research
 * infrastructure construction
+* redundancy creation
+
+These activities expand future intervention possibilities.
 
 ---
 
-## 20. Net Affordance Dynamics
+# Part VI: Resilience
 
-The relevant quantity is:
+## 21. Buffering
+
+Buffers store sustaining flows.
+
+Examples include:
+
+* savings
+* inventories
+* energy storage
+* institutional memory
+* food reserves
+
+Buffers delay the effects of flow interruption.
+
+---
+
+## 22. Redundancy
+
+Redundancy creates multiple pathways to required flows.
+
+Examples include:
+
+* multiple suppliers
+* backup generators
+* distributed knowledge repositories
+* diverse food systems
+
+Redundancy increases viability.
+
+---
+
+## 23. Support Migration
+
+Support structures may survive by changing implementation.
+
+Examples:
 
 ```text
-Δ affordance capacity
+oral tradition
+↓
+writing
 ```
 
-not merely action.
+```text
+paper archives
+↓
+digital archives
+```
 
-Persistent growth occurs when affordance generation exceeds affordance loss.
+```text
+single datacenter
+↓
+distributed infrastructure
+```
+
+Implementation changes.
+
+Capability persists.
+
+---
+
+## 24. Reproductive Capacity
+
+The deepest support structures are those capable of reproducing support structures.
+
+Examples include:
+
+* education
+* engineering knowledge
+* scientific methodology
+* manufacturing capability
+
+Reproduction generates long-term resilience.
 
 ---
 
 # General Principle
 
-Persistent organization does not exist independently.
+Persistent organization does not arise from objects alone.
 
-Every persistent abstraction depends upon supporting structures.
+Persistent organization depends upon sustaining flows.
 
-Every support structure consumes resources.
+Support structures generate and regulate those flows.
 
-Every viability region is generated and maintained by supporting processes.
+Every sustaining flow depends upon additional sustaining flows.
 
-Affordance capacity emerges from maintained support.
+The dependency graph is only partially visible.
 
-Descriptions may be compressed indefinitely.
+Stable interfaces conceal support generation.
 
-Implementation cannot be abstracted away.
+Viability exists only while sustaining flows remain accessible.
 
-The hidden machinery remains necessary even when invisible.
+Affordances emerge from maintained support.
+
+Resilience emerges from buffering, redundancy, migration, and reproduction.
+
+Collapse occurs when sustaining flows become insufficient to resist degradation.
+
+The fundamental strategic problem of persistence is therefore:
+
+> discovering, maintaining, reproducing, diversifying, and protecting the sustaining flows upon which future viability depends.
